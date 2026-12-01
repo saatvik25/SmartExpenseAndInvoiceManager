@@ -3,6 +3,7 @@ from app.models.expense import Expense
 from app.schemas.expense import ExpenseCreate
 from typing import List
 
+
 class ExpenseRepository:
     def __init__(self, db: Session):
         self.db = db
